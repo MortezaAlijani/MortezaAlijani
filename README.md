@@ -11,7 +11,7 @@
 I work on **signal processing, estimation and sensor fusion, and machine learning for localisation and navigation**, indoors and outdoors, including satellites. Two problems drive my research:
 
 - **Trustworthy positioning:** find what limits a position estimate (noise, model error or an adversary), fix it, and certify what remains.
-- **Navigating by everyday light:** positioning, tracking and sensing with the unmodulated light that is already around us.
+- **Event-based positioning:** positioning and tracking with event cameras and other event-driven sensors, starting from the flicker of lights that are already installed.
 
 🎓 **PhD in Electrical Engineering**, Ghent University and imec, 2026<br>
 Thesis: *Design of Unmodulated Visible Light Positioning and AI-Enhanced Visible Light Sensing Approaches*<br>
@@ -21,7 +21,7 @@ Earlier: MSc in Mechatronics Engineering (University of Trento) and MSc in Elect
 
 | Methods | Domain | Own problems |
 |---|---|---|
-| Signal processing · Estimation theory · Sensor fusion · Machine learning | Localisation and navigation: optical, RF, GNSS and LEO, inertial | Trustworthy positioning · Navigating by everyday light |
+| Signal processing · Estimation theory · Sensor fusion · Machine learning | Localisation and navigation: optical, RF, GNSS and LEO, inertial | Trustworthy positioning · Event-based positioning |
 
 Applications, taken project by project: visible light positioning and sensing, asset tracking, positioning under GNSS interference, and navigation for drones and vehicles in GNSS-denied spaces.
 
@@ -43,4 +43,4 @@ MATLAB · Python (NumPy, SciPy, scikit-learn, pandas, Matplotlib, PyTorch, Tenso
 
 * Institutional email: [morteza.alijani@ugent.be](mailto:morteza.alijani@ugent.be)
 * Personal email: [morteza.alijani@gmail.com](mailto:morteza.alijani@gmail.com)
-* Ghent, Belgium · 🤝 open to collaborations on trustworthy positioning, light-based positioning and sensing, and localisation and navigation
+* Ghent, Belgium · 🤝 open to collaborations on trustworthy positioning, event-based and light-based positioning, and localisation and navigation

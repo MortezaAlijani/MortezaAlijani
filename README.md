@@ -8,26 +8,30 @@
 [![Email UGent](https://img.shields.io/badge/Email-UGent-1E64C8?logo=maildotru&logoColor=white)](mailto:morteza.alijani@ugent.be)
 [![Email Gmail](https://img.shields.io/badge/Email-Gmail-EA4335?logo=gmail&logoColor=white)](mailto:morteza.alijani@gmail.com)
 
-I work at the intersection of **intelligent sensing, localisation, estimation, signal processing and autonomous systems**, developing model-based and data-driven methods for **visible light positioning and sensing (VLP/S)**, optical wireless sensing, IoT-enabled localisation and sensor fusion.
+I work on **signal processing, estimation and sensor fusion, and machine learning for localisation and navigation**, indoors and outdoors, including satellites. Two problems drive my research:
 
-The question running through all of it: *how much information does a signal carry about where things are?* I work with both **radio-frequency** and **optical** signals.
+- **Trustworthy positioning:** find what limits a position estimate (noise, model error or an adversary), fix it, and certify what remains.
+- **Navigating by everyday light:** positioning, tracking and sensing with the unmodulated light that is already around us.
 
 🎓 **PhD in Electrical Engineering**, Ghent University and imec, 2026<br>
 Thesis: *Design of Unmodulated Visible Light Positioning and AI-Enhanced Visible Light Sensing Approaches*<br>
 Earlier: MSc in Mechatronics Engineering (University of Trento) and MSc in Electrical Engineering (Communications)
 
-## 🔬 Research Interests
+## 🔬 Research
 
-* Visible light positioning and sensing (VLP/S), optical wireless sensing
-* Radio-frequency positioning and sensing: GNSS-based cooperative localisation, spectrum sensing
-* Localisation, positioning and navigation
-* Estimation, sensor fusion and statistical signal processing
-* Machine learning for sensing and localisation
-* IoT-enabled and autonomous systems
+| Methods | Domain | Own problems |
+|---|---|---|
+| Signal processing · Estimation theory · Sensor fusion · Machine learning | Localisation and navigation: optical, RF, GNSS and LEO, inertial | Trustworthy positioning · Navigating by everyday light |
+
+Applications, taken project by project: visible light positioning and sensing, asset tracking, positioning under GNSS interference, and navigation for drones and vehicles in GNSS-denied spaces.
+
+## 📚 Teaching
+
+Open course material on digital signal processing, estimation, machine learning, MATLAB, FPGA and embedded systems is in preparation and will be released here.
 
 ## 🛠️ Tools
 
-MATLAB · Python (NumPy, SciPy, scikit-learn, pandas, Matplotlib, PyTorch, TensorFlow) · C/C++ · LaTeX · Git · Visual Studio Code · Embedded prototyping
+MATLAB · Python (NumPy, SciPy, scikit-learn, pandas, Matplotlib, PyTorch, TensorFlow) · C/C++ · Verilog and Vitis HLS · ESP-IDF · LaTeX · Git · Visual Studio Code
 
 ## 🌐 Profiles
 
@@ -39,4 +43,4 @@ MATLAB · Python (NumPy, SciPy, scikit-learn, pandas, Matplotlib, PyTorch, Tenso
 
 * Institutional email: [morteza.alijani@ugent.be](mailto:morteza.alijani@ugent.be)
 * Personal email: [morteza.alijani@gmail.com](mailto:morteza.alijani@gmail.com)
-* Ghent, Belgium · 🤝 open to collaborations on optical wireless positioning and sensing, localisation and navigation, and ML-assisted sensing
+* Ghent, Belgium · 🤝 open to collaborations on trustworthy positioning, light-based positioning and sensing, and localisation and navigation
